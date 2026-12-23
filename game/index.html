@@ -202,7 +202,7 @@ function stepPlayer(dt) {
   const wantBoost = down(" ") && p.boost > 0 && !p.finished;
   if (wantBoost && !p.boosting) sfx.boost();
   p.boosting = wantBoost;
-  if (p.boosting) p.boost = Math.max(0, p.boost - 42 * dt);
+  if (p.boosting) p.boost = Math.max(0, p.boost - 38 * dt);
 
   const topSpeed = (offRoad ? 118 : 252) + (p.boosting ? 128 : 0);
   if (!p.finished && down("arrowup", "w")) p.speed += (p.boosting ? 300 : 205) * dt;
